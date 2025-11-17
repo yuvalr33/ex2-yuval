@@ -2,6 +2,35 @@
 /* This is a custom font from google fonts */
 @import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
 
+@font-face {
+  font-family: "Masada";
+  src: url("/fonts/Masada-Book.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Masada";
+  src: url("/fonts/Masada-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Masada";
+  src: url("/fonts/Masada-Demi.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Masada";
+  src: url("/fonts/Masada-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+
+
 /* what is :root? https://developer.mozilla.org/en-US/docs/Web/CSS/:root */
 :root {
   /* Define design variables */
@@ -12,8 +41,10 @@
 
   --border-radius: 0.5rem;
 
-  --font-titles: "Rubik", serif;
-  --font-body: system-ui, sans-serif; /* system-ui matches the user's system font */
+  --font-titles: "Masada", "Rubik", serif;
+  --font-body: "Masada", system-ui, sans-serif; /* system-ui matches the user's system font */
+  --font-title-weight: 700; /* Bold */
+  --font-body-weight: 300;  /* Book */
 }
 
 body {
@@ -50,6 +81,10 @@ header {
     margin: 0;
   }
 
+  p {
+    margin: 0;
+  }
+
   nav {
     display: flex;
     flex-direction: row;
@@ -69,7 +104,10 @@ footer {
 
 /* Text */
 p {
-  margin: 1rem 0;
+  margin-top: 1rem;
+  font-family: var(--font-titles);
+  font-weight: 300;
+  font-optical-sizing: auto;
 }
 
 ul,
@@ -79,6 +117,8 @@ ol {
 
 li {
   margin-top: 0.3rem;
+  font-weight: 300;
+  font-optical-sizing: auto;
 }
 
 h1,
@@ -175,4 +215,45 @@ fieldset {
   &:active {
     filter: brightness(80%);
   }
+}
+
+/* ===== Global Scaling ===== */
+
+html {
+  font-size: 16px;
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  html {
+    font-size: 12px;
+  }
+}
+
+.button-link {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 14px;
+
+  border: 1px solid var(--color-accent);   /* כחול עדין תואם ללינקים */
+  border-radius: 4px;
+
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+
+  transition: 0.2s ease;
+}
+
+.button-link:hover {
+  background: #f3f6ff;      /* כחול מאוד בהיר */
+  border-color: var(--color-accent);
+  color:var(--color-accent);
 }

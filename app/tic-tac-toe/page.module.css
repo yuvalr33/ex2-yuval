@@ -1,0 +1,69 @@
+/* Main layout */
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #f9f9f9, #ececec);
+}
+
+/* Title styling */
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+/* Board container */
+.boardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Status message */
+.status {
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Board rows */
+.boardRow {
+  display: flex;
+}
+
+/* Individual square styling */
+.square {
+  width: 80px;
+  height: 80px;
+  margin: 4px;
+  background-color: white;
+  border: 2px solid #555;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.square:hover {
+  background-color: #f0f0f0;
+}
+
+/* Restart button */
+.restartButton {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.restartButton:hover {
+  background-color: #0059c1;
+}

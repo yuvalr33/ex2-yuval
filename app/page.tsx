@@ -1,53 +1,52 @@
-import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
     <main>
       <div>
-        <h2>Welcome to the Product Jam Starter Kit</h2>
+        <h2>Welcome to My Digital Product Jam Project</h2>
+
         <p>
-          Feel free to look around, edit the source code and navigate to the
-          demos.
+          This site presents three assignments created as part of the
+          Digital Product Jam course: a React-based game, an API-driven
+          art gallery, and a design implementation based on a Figma
+          prototype.
         </p>
-        <Image
-          src="/huji.svg"
-          alt="HUJI Logo"
-          width="80"
-          height="80"
-          priority
-        />
-        <Image
-          src="/bezalel.svg"
-          alt="Bezalel Logo"
-          className="item"
-          width="80"
-          height="80"
-          priority
-        />
+
         <div>
-          <h2>Lorem Ipsum</h2>
+          <h2>Project Sections</h2>
+
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
-            faucibus sit amet nunc nec vehicula. Fusce ornare nec nulla non
-            imperdiet. Fusce vel sodales justo. Sed efficitur arcu lorem, at
-            iaculis odio ultricies et. Duis rutrum urna nec elit bibendum, sed
-            hendrerit nulla posuere. Vestibulum vestibulum, ante non tincidunt
-            posuere, dui arcu lacinia nisl, nec rhoncus massa arcu ac ipsum. Nam
-            congue interdum tortor, eu dignissim massa scelerisque vitae. Sed
-            ultricies bibendum congue. Praesent non magna id ligula maximus
-            luctus. Donec vitae nibh quis neque luctus sagittis et eget nunc.
-            Aliquam id ullamcorper lacus. Lorem ipsum dolor sit amet,
-            consectetur adipiscing elit. Pellentesque habitant morbi tristique
-            senectus et netus et malesuada fames ac turpis egestas. Curabitur
-            tempor quis dolor a lacinia.
+            The site includes three pages, each highlighting a different
+            component of the project:
           </p>
+
           <ul>
             <li>
-              Aliquam maximus tellus sed lacus venenatis, ac cursus eros mollis.
+              <strong>Tic-Tac-Toe:</strong> A simple React implementation of the classic X–O game.
+              <br />
+              <Link href="/tic-tac-toe" className="button-link">
+                Go to Tic-Tac-Toe →
+              </Link>
             </li>
-            <li>In id ante sed sem pharetra molestie et vitae arcu.</li>
-            <li>Cras pharetra turpis at pretium elementum.</li>
-            <li>Donec ultrices felis vel lectus auctor iaculis.</li>
+
+            <li>
+              <strong>Art Gallery:</strong> A gallery that retrieves and displays artwork from the
+              Metropolitan Museum API.
+              <br />
+              <Link href="/art" className="button-link">
+                Go to Art Gallery →
+              </Link>
+            </li>
+
+            <li>
+              <strong>Design Page:</strong> A layout implementing a Figma design, adapted for both desktop
+              and mobile displays.
+              <br />
+              <Link href="/design" className="button-link">
+                Go to Design Page →
+              </Link>
+            </li>
           </ul>
         </div>
       </div>

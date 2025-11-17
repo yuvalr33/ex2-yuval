@@ -1,0 +1,285 @@
+/* ===== Wrapper ===== */
+.wrapper {
+  font-family: var(--font-masada);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background: #ffffff;
+}
+
+
+/* ===== Page Layout ===== */
+.container {
+  width: 100%;
+  max-width: 440px;
+  padding: 1.5rem 0.75rem; /* 24px 12px */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  direction: rtl;
+  margin: 0 auto;
+}
+
+/* כל הילדים ברוחב מלא */
+.container > * {
+  width: 100%;
+}
+
+
+/* ===== Boats ===== */
+.boatsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 3.625rem; /* 58px */
+  padding: 0 0.625rem; /* 10px */
+}
+
+.boatIcon {
+  width: 7.3125rem; /* 117px */
+  height: 3rem;     /* 48px */
+}
+
+
+/* ===== Title ===== */
+.mainTitle {
+  font-size: 5.625rem;   /* 90px */
+  font-weight: 550;
+  line-height: 4rem;     /* 64px */
+  color: #314ff8;
+  text-align: center;
+  margin-top: 2.5rem;    /* 40px */
+  margin-bottom: 1.25rem; /* 20px */
+
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+
+/* ===== Subtitle ===== */
+.subtitle {
+  font-size: 2rem;       /* 32px */
+  font-weight: 400;
+  line-height: 2.25rem;  /* 36px */
+  text-align: center;
+  color: #314ff8;
+  margin-bottom: 4.375rem; /* 70px */
+}
+
+
+/* ===== Section Frame ===== */
+.sectionFrame {
+  border: 5px solid #314ff8;
+  color: #314ff8;
+
+  font-size: 4rem;       /* 64px */
+  font-weight: 550;
+  line-height: 4rem;     /* 64px */
+
+  text-align: center;
+  padding: 0.75rem 0;    /* 12px */
+
+  width: 100%;
+  max-width: 100%;
+  margin: 0.625rem auto 2.1875rem auto; /* 10px 35px */
+  box-sizing: border-box;
+
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+
+/* ===== Sections ===== */
+.sectionBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 25.6rem;
+}
+
+
+/* ===== Section Title ===== */
+.sectionTitle {
+  font-size: 2.625rem;     /* 42px */
+  font-weight: 450;
+  line-height: 3.375rem;   /* 54px */
+  letter-spacing: 0.9375rem; /* 15px */
+  color: #314ff8;
+  text-align: center;
+
+  text-decoration: underline;
+  text-decoration-thickness: 8%;
+  margin-bottom: 1.25rem; /* 20px */
+
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+
+/* ===== Grid ===== */
+.designGrid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(0, 1.5fr);
+  column-gap: 1.25rem; /* 20px */
+  row-gap: 2.5rem;     /* 40px */
+}
+
+.designName {
+  text-align: right;
+  font-size: 1.5rem;   /* 24px */
+  font-weight: 700;
+  line-height: 2.125rem; /* 34px */
+  color: #314ff8;
+}
+
+.designRole {
+  text-align: left;
+  font-size: 1.5rem;  /* 24px */
+  font-weight: 400;
+  line-height: 2.125rem; /* 34px */
+  color: #314ff8;
+}
+
+.designNameEN {
+  text-align: right;
+  font-size: 1.5rem;  /* 24px */
+  font-weight: 400;
+  line-height: 2.125rem; /* 34px */
+  color: #314ff8;
+  direction: ltr;
+}
+
+.designRoleEN {
+  text-align: left;
+  font-size: 1.5rem;   /* 24px */
+  font-weight: 700;
+  line-height: 2.125rem; /* 34px */
+  color: #314ff8;
+  direction: ltr;
+}
+
+
+/* ===== About Section ===== */
+.aboutSection {
+  margin-top: 4.75rem; /* 76px */
+}
+
+.aboutText {
+  font-size: 2.25rem;      /* 36px */
+  font-weight: 550;
+  line-height: 3.4375rem;  /* 55px */
+  color: #314ff8;
+  text-align: center;
+  padding: 0 0.625rem 0.9375rem 0.625rem;
+  margin-top: 2.1875rem;   /* 35px */
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;           /* 10px */
+
+  word-break: break-word;
+  overflow-wrap: anywhere;
+
+  
+}
+
+
+/* ===== Values Section ===== */
+.valuesSection {
+  margin-top: 1.875rem;  /* 30px */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  
+}
+
+.valuesWrapper {
+  width: 100%;
+  max-width: 24.4rem;
+  padding: 1.25rem 0;     /* 20px */
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;           /* 20px */
+}
+
+.valueRow {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 2.0625rem; /* 33px */
+}
+
+.valueText {
+  font-size: 1.5rem;       /* 24px */
+  font-weight: 400;
+  line-height: 2.125rem; /* 34px */
+  color: #314ff8;
+  flex: 1;
+  text-align: right;
+
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.valueDot {
+  width: 1.875rem; /* 30px */
+  height: 1.875rem;
+  background-color: #314ff8;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.longTextBlock {
+  color: #314ff8;
+  text-align: right;
+
+  font-family: var(--font-masada);
+  font-size: 1.5rem;      /* 24px */
+  font-weight: 400;
+  line-height: 2.125rem;  /* 34px */
+
+  width: 100%;
+  max-width: 25.625rem;   /* 410px Figma */
+  padding: 0 0.225rem;     /* ריווח זהה לפיגמה */
+  
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.94rem;           /* רווח בין פסקאות */
+  margin: 0 auto;         /* באמצע המסך */
+  box-sizing: border-box;
+}
+
+
+/* ==== Bullets Style Fix ==== */
+.aboutText ul,
+.longTextBlock ul {
+  list-style-type: disc;     /* נקודה מלאה */
+  list-style-position: outside; /* הנקודה נמצאת מחוץ לטקסט */
+  padding-right: 1.2rem;     /* כדי שלא ייכנס פנימה */
+  margin: 0;
+}
+
+.aboutText li,
+.longTextBlock li {
+  font-size: 1.5rem;
+  line-height: 2.3rem;
+  margin-bottom: 0.75rem;
+  direction: rtl;
+}
+
+.origamiImage {
+  width: 23.375rem;
+  height: 16.8125rem;
+  aspect-ratio: 374 / 269;
+
+  padding: 0 0.625rem 0.9375rem 0.625rem;
+
+  object-fit: contain; /* שלא ייחתך */
+  display: block;
+  margin: 0 auto; /* באמצע */
+}
+
